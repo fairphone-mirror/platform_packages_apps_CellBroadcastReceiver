@@ -31,13 +31,13 @@
     <!-- 4379, 4392 -->
     <!-- group IT-Alet Level 1,2,3 together, controlled by a single user settings -->
     <string-array name="cmas_alert_extreme_channels_range_strings" translatable="false">
-        <item>0x1113:rat=gsm, emergency=true</item>
-        <item>0x1117:rat=gsm, emergency=true</item>
-        <item>0x111B:rat=gsm, emergency=true</item>
+        <item>0x1113-0x1113:rat=gsm, emergency=true</item>
+        <item>0x1117-0x1117:rat=gsm, emergency=true</item>
+        <item>0x111B-0x111B:rat=gsm, emergency=true</item>
         <!-- additional language -->
-        <item>0x1120:rat=gsm, emergency=true, filter_language=true</item>
-        <item>0x1124:rat=gsm, emergency=true, filter_language=true</item>
-        <item>0x1128:rat=gsm, emergency=true, filter_language=true</item>
+        <item>0x1120-0x1120:rat=gsm, emergency=true</item>
+        <item>0x1124-0x1124:rat=gsm, emergency=true</item>
+        <item>0x1128-0x1128:rat=gsm, emergency=true</item>
     </string-array>
 
     <!-- 4381, 4394 -->
