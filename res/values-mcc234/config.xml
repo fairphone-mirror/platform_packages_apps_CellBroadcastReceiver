@@ -66,4 +66,7 @@
   <!-- whether to display a separate exercise test settings. today, most of time, exercise channels was controlled by the main test toggle. -->
   <bool name="show_separate_exercise_settings">true</bool>
   <bool name="show_test_settings">false</bool>
+
+  <!-- Whether to always sound CBS alerts at full volume -->
+  <bool name="use_full_volume">true</bool>
 </resources>
