@@ -64,6 +64,12 @@
                           android:summary="@string/enable_cmas_amber_alerts_summary"
                           android:title="@string/enable_cmas_amber_alerts_title" />
 
+        <!-- Enable CMAS AMBER alerts -->
+        <SwitchPreference android:defaultValue="true"
+                          android:key="enable_cmas_amber_alerts"
+                          android:summary="@string/enable_cmas_amber_alerts_summary"
+                          android:title="@string/enable_cmas_amber_alerts_title" />
+
         <!-- Enable public safety messages -->
         <SwitchPreference android:defaultValue="@bool/public_safety_messages_enabled_default"
                           android:key="enable_public_safety_messages"
